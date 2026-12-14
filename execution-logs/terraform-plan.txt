@@ -1,0 +1,7 @@
+[0m[1mdocker_image.nginx: Refreshing state... [id=sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195dnginx:latest][0m
+[0m[1mdocker_container.nginx: Refreshing state... [id=0b309689e2800408f735fc49079e5939bbb88af10aae817cfc69d29f929144a6][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
