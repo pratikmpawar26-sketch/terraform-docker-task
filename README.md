@@ -68,8 +68,10 @@ terraform-docker-task/
 ```
 
 ## Conclusion
+ HEAD
 Successfully demonstrated Infrastructure as Code (IaC) using Terraform and Docker through GitHub Codespaces.
 
 The project automated the deployment of an Nginx Docker container, verified its execution, and documented the infrastructure configuration and execution results.
 
 This project demonstrates how Terraform simplifies infrastructure provisioning and management through code.
+Successfully demonstrated Infrastructure as Code using Terraform and Docker through GitHub Codespaces.
